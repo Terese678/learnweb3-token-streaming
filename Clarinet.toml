@@ -1,0 +1,21 @@
+[project]
+name = 'stacks-token-streaming'
+description = 'A smart contract for streaming STX payments over time - LearnWeb3 tutorial implementation for Stacks Ascent Program'
+authors = ["Timothy - Stacks Ascent Program"]
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+
+[contracts.stream]
+path = 'contracts/stream.clar'
+clarity_version = 3
+epoch = 3.0
+
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
